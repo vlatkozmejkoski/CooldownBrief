@@ -1,0 +1,42 @@
+## Interface: 120007
+## Title: CooldownBrief
+## Notes: Party-wide Mythic+ boss cooldown coverage planner
+## Author: CooldownBrief contributors
+## Version: 0.1.0
+## SavedVariables: CooldownBriefDB
+
+Libs\LibStub.lua
+Libs\LibDeflate.lua
+Libs\LibCustomGlow-1.0.lua
+
+Namespace.lua
+Generated\Data.lua
+
+Core\Util.lua
+Core\Logger.lua
+Core\EventBus.lua
+Core\Database.lua
+Core\SlashCommands.lua
+
+Roster\Roster.lua
+Planner\Occurrences.lua
+Planner\Readiness.lua
+Planner\Diagnostics.lua
+Plans\Plans.lua
+Comm\Codec.lua
+Comm\Transport.lua
+Bind\Bind.lua
+Macros\Macros.lua
+Capture\Capture.lua
+Runtime\Matcher.lua
+Runtime\HUD.lua
+Runtime\Controller.lua
+UI\Icons.lua
+UI\Theme.lua
+UI\Assets.lua
+UI\Components.lua
+UI\PlanTimeline.lua
+UI\PlannerFrame.lua
+UI\Options.lua
+
+Bootstrap.lua

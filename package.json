@@ -1,0 +1,31 @@
+{
+  "name": "cooldownbrief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone World of Warcraft Mythic+ boss cooldown coverage planner",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "npm@10.9.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "tsx tools/generate.ts data/default.json addon/CooldownBrief/Generated/Data.lua",
+    "generate:check": "tsx tools/generate.ts --check data/default.json addon/CooldownBrief/Generated/Data.lua",
+    "test": "npm run test:ts",
+    "test:ts": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lua:syntax": "node tools/check-lua-syntax.mjs",
+    "check": "npm run generate:check && npm run typecheck && npm run test:ts && npm run lua:syntax",
+    "link:addon": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/link-addon.ps1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "luaparse": "^0.3.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.2",
+    "zod": "^3.24.3"
+  }
+}

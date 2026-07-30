@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "season": "Midnight Season 1",
+  "fightLength": 300,
+  "dungeons": [
+    {
+      "id": "WINDRUNNER_SPIRE",
+      "name": "Windrunner Spire",
+      "abbr": "WRS",
+      "navLabel": "SPIRE",
+      "icon": 7266215,
+      "iconSpellID": 1254840,
+      "backgroundFileID": 7266211,
+      "zoneID": 2805,
+      "trash": [
+        { "spellID": 1217010, "name": "Ferocious Pounce" },
+        { "spellID": 1216963, "name": "Spore Dispersal" },
+        { "spellID": 473776, "name": "Fetid Spew" }
+      ],
+      "bosses": [
+        {
+          "id": 3056,
+          "name": "Emberdawn",
+          "phases": [
+            {
+              "name": "Setup",
+              "firstAt": 6,
+              "period": 0,
+              "events": [
+                {
+                  "spellID": 466556,
+                  "name": "Flaming Updraft",
+                  "at": 0,
+                  "cast": 1.5,
+                  "customName": "DOT",
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+                }
+              ]
+            },
+            {
+              "name": "Rotation",
+              "firstAt": 15,
+              "period": 56,
+              "events": [
+                {
+                  "spellID": 465904,
+                  "name": "Burning Gale",
+                  "at": 0,
+                  "cast": 3,
+                  "customName": "AOE",
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+                },
+                {
+                  "spellID": 466556,
+                  "name": "Flaming Updraft",
+                  "at": 30,
+                  "cast": 1.5,
+                  "customName": "DOT",
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+                },
+                {
+                  "spellID": 466556,
+                  "name": "Flaming Updraft",
+                  "at": 46,
+                  "cast": 1.5,
+                  "customName": "DOT",
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+                }
+              ]
+            }
+          ],
+          "abilities": [
+            { "spellID": 466556, "name": "Flaming Updraft", "durations": [6, 15.5] },
+            { "spellID": 466064, "name": "Searing Beak", "durations": [10, 13] },
+            { "spellID": 465904, "name": "Burning Gale", "durations": [15, 30] }
+          ]
+        },
+        {
+          "id": 3057,
+          "name": "Derelict Duo",
+          "phases": [
+            {
+              "firstAt": 11,
+              "period": 58,
+              "events": [
+                {
+                  "spellID": 472745,
+                  "name": "Splattering Spew",
+                  "at": 0,
+                  "cast": 4,
+                  "customName": "Circle",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+                },
+                {
+                  "spellID": 472745,
+                  "name": "Splattering Spew",
+                  "at": 27,
+                  "cast": 4,
+                  "customName": "Circle",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+                },
+                {
+                  "spellID": 472795,
+                  "name": "Heaving Yank",
+                  "at": 43,
+                  "cast": 7,
+                  "customName": "Hook",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_START", "offset": 0 }
+                }
+              ]
+            }
+          ],
+          "abilities": [
+            { "spellID": 472745, "name": "Splattering Spew", "durations": [8, 27.33] },
+            { "spellID": 472888, "name": "Bone Hack", "durations": [17.33] },
+            { "spellID": 474105, "name": "Curse of Darkness", "durations": [22.67] },
+            { "spellID": 472736, "name": "Debilitating Shriek", "durations": [48] }
+          ]
+        },
+        {
+          "id": 3058,
+          "name": "Commander Kroluk",
+          "phases": [
+            {
+              "firstAt": 60,
+              "period": 60,
+              "count": 2,
+              "events": [
+                {
+                  "spellID": 468070,
+                  "name": "Rallying Bellow",
+                  "at": 0,
+                  "cast": 0,
+                  "customName": "Rally",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_START", "offset": 0 }
+                },
+                {
+                  "spellID": 1270620,
+                  "name": "Flame Nova",
+                  "at": 20,
+                  "cast": 0,
+                  "customName": "AOE",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_START", "offset": 0 }
+                }
+              ]
+            }
+          ],
+          "abilities": [
+            { "spellID": 467620, "name": "Rampage", "durations": [3, 30] },
+            { "spellID": 470963, "name": "Bladestorm", "durations": [8, 0] },
+            { "spellID": 472081, "name": "Reckless Leap", "durations": [10, 37] },
+            { "spellID": 1253272, "name": "Intimidating Shout", "durations": [18, 45] }
+          ]
+        },
+        {
+          "id": 3059,
+          "name": "The Restless Heart",
+          "phases": [
+            {
+              "name": "Opener",
+              "firstAt": 9,
+              "period": 0,
+              "events": [
+                {
+                  "spellID": 472556,
+                  "name": "Arrow Rain",
+                  "at": 0,
+                  "cast": 3,
+                  "customName": "Arrow",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_START", "offset": 0 }
+                }
+              ]
+            },
+            {
+              "name": "Bullseye Windblast",
+              "firstAt": 25,
+              "period": 66,
+              "events": [
+                {
+                  "spellID": 468429,
+                  "name": "Bullseye Windblast",
+                  "at": 0,
+                  "cast": 7,
+                  "customName": "Jump",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_START", "offset": 0 }
+                },
+                {
+                  "spellID": 472556,
+                  "name": "Arrow Rain",
+                  "at": 23,
+                  "cast": 3,
+                  "customName": "Arrow",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_START", "offset": 0 }
+                },
+                {
+                  "spellID": 1253986,
+                  "name": "Gust Shot",
+                  "at": 34,
+                  "cast": 0,
+                  "customName": "Circle",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 5000 }
+                }
+              ]
+            }
+          ],
+          "abilities": [
+            { "spellID": 472556, "name": "Arrow Rain", "durations": [9, 11] },
+            { "spellID": 472662, "name": "Tempest Slash", "durations": [21] },
+            { "spellID": 1253986, "name": "Gust Shot", "durations": [23.5] },
+            { "spellID": 468429, "name": "Bullseye Windblast", "durations": [24, 53] },
+            { "spellID": 474528, "name": "Bolt Gale", "durations": [39] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SEAT_TRIUMVIRATE",
+      "name": "Seat of the Triumvirate",
+      "abbr": "SEAT",
+      "navLabel": "SEAT",
+      "icon": 1711340,
+      "iconSpellID": 252631,
+      "backgroundFileID": 1717768,
+      "zoneID": 1753,
+      "trash": [
+        { "spellID": 1262509, "name": "Chains of Subjugation" },
+        { "spellID": 1262441, "name": "Eruption" }
+      ],
+      "bosses": [
+        {
+          "id": 2065,
+          "name": "Zuraal the Ascended",
+          "abilities": [
+            {
+              "spellID": 1263399,
+              "name": "Oozing Slam",
+              "firstAt": 20,
+              "period": 57,
+              "cast": 3,
+              "customName": "ADDS",
+              "aoe": true,
+              "allowedInPlan": true,
+              "allowInTimeline": true,
+              "durations": [22],
+              "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+            },
+            {
+              "spellID": 1263297,
+              "name": "Crashing Void",
+              "firstAt": 48,
+              "period": 57,
+              "cast": 5,
+              "customName": "AOE",
+              "aoe": true,
+              "allowedInPlan": true,
+              "allowInTimeline": true,
+              "durations": [50],
+              "defMarker": { "mode": "BEFORE_CAST_END", "offset": 2000 }
+            },
+            { "spellID": 1263440, "name": "Void Slash", "durations": [4, 40] },
+            { "spellID": 1263282, "name": "Decimate", "durations": [7, 28] },
+            { "spellID": 1268916, "name": "Null Palm", "durations": [16] }
+          ]
+        },
+        {
+          "id": 2066,
+          "name": "Saprish",
+          "abilities": [
+            {
+              "spellID": 1280065,
+              "name": "Phase Dash",
+              "firstAt": 20,
+              "period": 38,
+              "cast": 5,
+              "customName": "ORB",
+              "allowedInPlan": true,
+              "allowInTimeline": true,
+              "durations": [20],
+              "defMarker": { "mode": "BEFORE_CAST_END", "offset": 0 }
+            },
+            {
+              "spellID": 1263523,
+              "name": "Overload",
+              "firstAt": 32,
+              "period": 38,
+              "cast": 4,
+              "customName": "AOE",
+              "aoe": true,
+              "allowedInPlan": true,
+              "allowInTimeline": true,
+              "durations": [32],
+              "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+            },
+            { "spellID": 245742, "name": "Shadow Pounce", "durations": [4, 12] },
+            { "spellID": 1248219, "name": "Void Bomb", "durations": [6, 10] }
+          ]
+        },
+        {
+          "id": 2067,
+          "name": "Viceroy Nezhar",
+          "abilities": [
+            {
+              "spellID": 1263542,
+              "name": "Mass Void Infusion",
+              "firstAt": 8,
+              "period": 65,
+              "cast": 2,
+              "customName": "CHANNEL",
+              "aoe": true,
+              "allowedInPlan": true,
+              "allowInTimeline": true,
+              "durations": [12],
+              "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+            },
+            {
+              "spellID": 1263538,
+              "name": "Umbral Tentacles",
+              "firstAt": 26,
+              "period": 65,
+              "cast": 3,
+              "customName": "TENTACLE",
+              "aoe": true,
+              "allowedInPlan": true,
+              "allowInTimeline": true,
+              "durations": [26],
+              "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+            },
+            {
+              "spellID": 1263529,
+              "name": "Collapsing Void",
+              "firstAt": 47,
+              "period": 65,
+              "cast": 9,
+              "customName": "AOE",
+              "aoe": true,
+              "allowedInPlan": true,
+              "allowInTimeline": true,
+              "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+            },
+            { "spellID": 244750, "name": "Mind Blast", "durations": [2, 4, 6, 12, 14] },
+            { "spellID": 1277358, "name": "Gates of the Abyss", "durations": [6, 18] },
+            { "spellID": 1263528, "name": "Repulse", "durations": [45] }
+          ],
+          "durationGroups": {
+            "6": [1277358, 244750, 244750],
+            "12": [1263542, 244750]
+          }
+        },
+        {
+          "id": 2068,
+          "name": "L'ura",
+          "phases": [
+            {
+              "name": "4-2 Regular",
+              "firstAt": 2,
+              "period": 96,
+              "events": [
+                {
+                  "spellID": 1265421,
+                  "name": "Dirge of Despair",
+                  "at": 0,
+                  "cast": 4,
+                  "customName": "DOT",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "AFTER_CAST_END", "offset": 0 }
+                },
+                {
+                  "spellID": 1265464,
+                  "name": "Discordant Beam",
+                  "at": 23,
+                  "cast": 7,
+                  "customName": "LINES",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_END", "offset": 2000 }
+                },
+                {
+                  "spellID": 1265464,
+                  "name": "Discordant Beam",
+                  "at": 56,
+                  "cast": 7,
+                  "customName": "LINES",
+                  "aoe": true,
+                  "allowedInPlan": true,
+                  "allowInTimeline": true,
+                  "defMarker": { "mode": "BEFORE_CAST_END", "offset": 2000 }
+                }
+              ]
+            }
+          ],
+          "abilities": [
+            { "spellID": 1265421, "name": "Dirge of Despair", "durations": [1.5] },
+            { "spellID": 1264196, "name": "Disintegrate", "durations": [5, 12] },
+            { "spellID": 1265463, "name": "Discordant Beam", "durations": [17, 24] },
+            { "spellID": 1265689, "name": "Grim Chorus", "durations": [28, 35] },
+            { "spellID": 1266003, "name": "Symphony of the Eternal Night", "durations": [1.5] },
+            { "spellID": 1265999, "name": "Siphon Void", "durations": [20] }
+          ],
+          "durationGroups": {
+            "1.5": [1265421, 1266003]
+          }
+        }
+      ]
+    }
+  ],
+  "cooldowns": [
+    { "token": "amz", "spellID": 51052, "name": "Anti-Magic Zone", "short": "AMZ", "cooldown": 180, "class": "DEATHKNIGHT", "category": "raid" },
+    { "token": "darkness", "spellID": 196718, "name": "Darkness", "short": "Dark", "cooldown": 180, "class": "DEMONHUNTER", "category": "raid" },
+    { "token": "rally", "spellID": 97462, "name": "Rallying Cry", "short": "Rally", "cooldown": 180, "class": "WARRIOR", "category": "raid" },
+    { "token": "zephyr", "spellID": 374227, "name": "Zephyr", "short": "Zeph", "cooldown": 120, "class": "EVOKER", "category": "raid" },
+    { "token": "spirit_link", "spellID": 98008, "name": "Spirit Link Totem", "short": "SLT", "cooldown": 180, "class": "SHAMAN", "role": "HEALER", "category": "healer" },
+    { "token": "healing_tide", "spellID": 108280, "name": "Healing Tide Totem", "short": "HTT", "cooldown": 180, "class": "SHAMAN", "role": "HEALER", "category": "healer" },
+    { "token": "ascendance_resto", "spellID": 114052, "name": "Ascendance", "short": "Asc", "cooldown": 180, "class": "SHAMAN", "role": "HEALER", "category": "healer" },
+    { "token": "tranquility", "spellID": 740, "name": "Tranquility", "short": "Tranq", "cooldown": 180, "class": "DRUID", "role": "HEALER", "category": "healer" },
+    { "token": "ironbark", "spellID": 102342, "name": "Ironbark", "short": "Bark", "cooldown": 90, "class": "DRUID", "role": "HEALER", "category": "external" },
+    { "token": "revival", "spellID": 115310, "name": "Revival", "short": "Rev", "cooldown": 180, "class": "MONK", "role": "HEALER", "category": "healer" },
+    { "token": "life_cocoon", "spellID": 116849, "name": "Life Cocoon", "short": "Cocoon", "cooldown": 120, "class": "MONK", "role": "HEALER", "category": "external" },
+    { "token": "aura_mastery", "spellID": 31821, "name": "Aura Mastery", "short": "AM", "cooldown": 180, "class": "PALADIN", "role": "HEALER", "category": "healer" },
+    { "token": "bop", "spellID": 1022, "name": "Blessing of Protection", "short": "BoP", "cooldown": 300, "class": "PALADIN", "category": "external" },
+    { "token": "sacrifice", "spellID": 6940, "name": "Blessing of Sacrifice", "short": "Sac", "cooldown": 120, "class": "PALADIN", "category": "external" },
+    { "token": "barrier", "spellID": 62618, "name": "Power Word: Barrier", "short": "PWB", "cooldown": 180, "class": "PRIEST", "spec": "Discipline", "role": "HEALER", "category": "healer" },
+    { "token": "pain_suppression", "spellID": 33206, "name": "Pain Suppression", "short": "PS", "cooldown": 180, "class": "PRIEST", "spec": "Discipline", "role": "HEALER", "category": "external" },
+    { "token": "divine_hymn", "spellID": 64843, "name": "Divine Hymn", "short": "Hymn", "cooldown": 180, "class": "PRIEST", "spec": "Holy", "role": "HEALER", "category": "healer" },
+    { "token": "guardian_spirit", "spellID": 47788, "name": "Guardian Spirit", "short": "GS", "cooldown": 180, "class": "PRIEST", "spec": "Holy", "role": "HEALER", "category": "external" },
+    { "token": "rewind", "spellID": 363534, "name": "Rewind", "short": "Rew", "cooldown": 180, "class": "EVOKER", "role": "HEALER", "category": "healer" },
+    { "token": "dream_flight", "spellID": 359816, "name": "Dream Flight", "short": "DF", "cooldown": 120, "class": "EVOKER", "role": "HEALER", "category": "healer" },
+    { "token": "ams", "spellID": 48707, "name": "Anti-Magic Shell", "short": "AMS", "cooldown": 45, "class": "DEATHKNIGHT", "category": "personal" },
+    { "token": "icebound", "spellID": 48792, "name": "Icebound Fortitude", "short": "IBF", "cooldown": 180, "class": "DEATHKNIGHT", "role": "TANK", "category": "personal" },
+    { "token": "blur", "spellID": 198589, "name": "Blur", "short": "Blur", "cooldown": 60, "class": "DEMONHUNTER", "category": "personal" },
+    { "token": "metamorphosis_tank", "spellID": 187827, "name": "Metamorphosis", "short": "Meta", "cooldown": 180, "class": "DEMONHUNTER", "role": "TANK", "category": "personal" },
+    { "token": "fortifying_brew", "spellID": 115203, "name": "Fortifying Brew", "short": "Fort", "cooldown": 120, "class": "MONK", "category": "personal" },
+    { "token": "divine_shield", "spellID": 642, "name": "Divine Shield", "short": "Bubble", "cooldown": 300, "class": "PALADIN", "category": "personal" },
+    { "token": "barkskin", "spellID": 22812, "name": "Barkskin", "short": "Barkskin", "cooldown": 60, "class": "DRUID", "category": "personal" },
+    { "token": "survival_instincts", "spellID": 61336, "name": "Survival Instincts", "short": "SI", "cooldown": 180, "class": "DRUID", "role": "TANK", "category": "personal" },
+    { "token": "shield_wall", "spellID": 871, "name": "Shield Wall", "short": "Wall", "cooldown": 180, "class": "WARRIOR", "role": "TANK", "category": "personal" },
+    { "token": "die_by_the_sword", "spellID": 118038, "name": "Die by the Sword", "short": "DBTS", "cooldown": 120, "class": "WARRIOR", "category": "personal" },
+    { "token": "aspect_turtle", "spellID": 186265, "name": "Aspect of the Turtle", "short": "Turtle", "cooldown": 180, "class": "HUNTER", "category": "personal" },
+    { "token": "ice_block", "spellID": 45438, "name": "Ice Block", "short": "Block", "cooldown": 240, "class": "MAGE", "category": "personal" },
+    { "token": "dispersion", "spellID": 47585, "name": "Dispersion", "short": "Disp", "cooldown": 120, "class": "PRIEST", "spec": "Shadow", "category": "personal" },
+    { "token": "astral_shift", "spellID": 108271, "name": "Astral Shift", "short": "Shift", "cooldown": 90, "class": "SHAMAN", "category": "personal" },
+    { "token": "unending_resolve", "spellID": 104773, "name": "Unending Resolve", "short": "UR", "cooldown": 180, "class": "WARLOCK", "category": "personal" },
+    { "token": "cloak", "spellID": 31224, "name": "Cloak of Shadows", "short": "Cloak", "cooldown": 120, "class": "ROGUE", "category": "personal" },
+    { "token": "obsidian_scales", "spellID": 363916, "name": "Obsidian Scales", "short": "Scales", "cooldown": 90, "class": "EVOKER", "category": "personal" }
+  ]
+}
